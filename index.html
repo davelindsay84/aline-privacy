@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aline — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 720px; margin: 2.5rem auto; padding: 0 1.2rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1a1a2e; background: #fbfbfe; }
+  @media (prefers-color-scheme: dark){ body{ color:#e6e6f0; background:#14141f; } a{ color:#8fb7ff; } }
+  h1 { font-size: 1.7rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .eff { color: #6b6b80; font-size: .9rem; margin-bottom: 1.5rem; }
+  ul { padding-left: 1.2rem; }
+  a { color: #2b5fd0; }
+</style>
+</head>
+<body>
+<h1>Aline — Privacy Policy</h1>
+<p class="eff">Effective date: 2026-06-19. Published by White Rice Games. Contact: <a href="mailto:dave@exigence.net">dave@exigence.net</a></p>
+
+<p>Aline is a puzzle game. We designed it to work without knowing who you are: there is <strong>no account, no sign-up, and no advertising</strong>. This policy explains the small amount of data the game handles, in plain language.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>The game plays fully offline. Your progress is saved <strong>on your device</strong>.</li>
+<li>Online features (the Nightfall leaderboard, Puzzle of the Day, purchases) use an <strong>anonymous install id</strong> — a random identifier created once when you first run the game. It is not your name, email, or device advertising id, and we cannot use it to identify or contact you.</li>
+<li>Optional gameplay analytics ("Share Stats") and crash reporting are <strong>off by default</strong> and only run if you turn them on.</li>
+<li>We never sell data, show ads, or share data with third parties for marketing, and we do <strong>not track you across other apps or websites</strong>.</li>
+</ul>
+
+<h2>Data stored on your device only</h2>
+<p>Game progress (completed puzzles, stars, scores, settings, hint balance, stardust) is stored locally in the app's private storage. It never leaves your device except as described below.</p>
+
+<h2>Leaderboard and online scores</h2>
+<p>If you play while online, your <strong>score</strong> (plus run duration and tiles cleared, used for cheat prevention) and your <strong>Puzzle of the Day streak</strong> are sent to our backend (hosted on Supabase) keyed to your anonymous install id. Leaderboard names shown in the game are whimsical handles generated from that anonymous id — you are never asked for, and we never store, a real name. You can play entirely offline; nothing is sent.</p>
+
+<h2>Optional analytics — "Share Stats" (off by default)</h2>
+<p>If you enable <strong>Settings → Share Stats</strong>, the game sends anonymous gameplay and performance events so we can see where the game is too hard, confusing, or slow. These events include:</p>
+<ul>
+<li><strong>Gameplay:</strong> e.g. puzzle completed, moves used, tutorial step reached, score.</li>
+<li><strong>Performance &amp; diagnostics:</strong> frame rates, memory use, your <strong>device model</strong> (e.g. "iPhone17,1"), <strong>operating system</strong>, and the <strong>app version</strong>.</li>
+</ul>
+<p>All of it is tied only to your anonymous install id. No personal information, free text, contacts, photos, location, or advertising identifiers are ever included. Turning Share Stats off stops collection immediately and deletes any events still waiting to send.</p>
+
+<h2>Optional crash reporting (off by default)</h2>
+<p>Under the same Share Stats consent, crash reports (stack traces and basic device model / OS information — no personal data) are sent to <strong>Sentry</strong> (sentry.io), a third-party crash-reporting processor, so we can fix bugs. This is disabled when Share Stats is off.</p>
+
+<h2>What our servers necessarily see</h2>
+<p>Any time the app contacts our backend (for the features above), the server receives your device's <strong>IP address</strong>, as with any internet request. We use it only to deliver the response and to guard against abuse; we do not use it to build a profile of you or to track you, and we do not store it alongside your gameplay data for analytics.</p>
+
+<h2>Purchases</h2>
+<p>In-app purchases are processed entirely by the <strong>App Store / Google Play</strong>. We receive a purchase receipt to deliver what you bought; we never see your payment details. Purchase entitlements are stored on your device and keyed to your anonymous install id for restore.</p>
+
+<h2>Sharing</h2>
+<p>When you share a result, the image is created on your device and handed to your operating system's standard share sheet — <strong>you</strong> choose where it goes. Nothing is sent to our servers, and we do not track whether or where you share.</p>
+
+<h2>Children</h2>
+<p>Aline does not collect personal information from anyone, including children. It contains no ads, no chat, and no user-generated content, and it does not track users. It is suitable for all ages.</p>
+
+<h2>Data retention and deletion</h2>
+<p>Server-side data (leaderboard scores, Puzzle of the Day streak, and optional analytics) is keyed only to your anonymous install id. To delete it, contact us at the address above — because the id is anonymous we may ask for details like your leaderboard handle and approximate play times to locate the rows, and we will remove everything for that id. Deleting the app deletes all local data.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes materially, the effective date above will be updated and the in-app link will point at the current version.</p>
+</body>
+</html>
