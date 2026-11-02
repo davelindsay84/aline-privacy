@@ -1,69 +1,301 @@
 <!doctype html>
+<!--
+  Aline privacy policy. Source: docs/store/privacy-policy.md in the game repo. Change
+  the markdown first, then regenerate the <main> body with
+    pandoc -f gfm -t html5 --email-obfuscation=none --wrap=none docs/store/privacy-policy.md
+  (then wrap each table in <div class="table-wrap">). Publish as index.html at the
+  root of the aline-privacy GitHub Pages repo.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aline — Privacy Policy</title>
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How the Aline puzzle game handles your data: what it sends, why, and how to control it.">
+<title>Aline: Privacy Policy</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { max-width: 720px; margin: 2.5rem auto; padding: 0 1.2rem;
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    color: #1a1a2e; background: #fbfbfe; }
-  @media (prefers-color-scheme: dark){ body{ color:#e6e6f0; background:#14141f; } a{ color:#8fb7ff; } }
-  h1 { font-size: 1.7rem; margin-bottom: .2rem; }
-  h2 { font-size: 1.15rem; margin-top: 2rem; }
-  .eff { color: #6b6b80; font-size: .9rem; margin-bottom: 1.5rem; }
-  ul { padding-left: 1.2rem; }
-  a { color: #2b5fd0; }
+  :root {
+    --bg: #fbfbfe; --fg: #1a1a2e; --muted: #5d5d73; --link: #2451c4;
+    --rule: #e2e2ec; --card: #f1f1f8; --mark-bg: #fff0b3; --mark-fg: #4a3500;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12121c; --fg: #e6e6f0; --muted: #a6a6bb; --link: #93b8ff;
+      --rule: #2b2b3c; --card: #1b1b29; --mark-bg: #5b4300; --mark-fg: #ffe9a8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: break-word;
+  }
+  main, footer { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+  main { padding-top: 32px; padding-bottom: 16px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .5rem; }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 2.2rem 0 .6rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin: .3rem 0; }
+  li > ul { margin: .3rem 0 0; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 1rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid var(--rule); }
+  th { background: var(--card); }
+  mark.confirm { background: var(--mark-bg); color: var(--mark-fg); padding: 0 .25em; border-radius: 3px; font-weight: 600; }
+  footer { color: var(--muted); font-size: .9rem; padding-top: 16px; padding-bottom: 40px; border-top: 1px solid var(--rule); }
+  footer a { color: inherit; }
+  @media (max-width: 480px) { body { font-size: 16px; } h1 { font-size: 1.5rem; } }
 </style>
 </head>
 <body>
-<h1>Aline — Privacy Policy</h1>
-<p class="eff">Effective date: 2026-06-19. Published by White Rice Games. Contact: <a href="mailto:dave@exigence.net">dave@exigence.net</a></p>
-
-<p>Aline is a puzzle game. We designed it to work without knowing who you are: there is <strong>no account, no sign-up, and no advertising</strong>. This policy explains the small amount of data the game handles, in plain language.</p>
-
-<h2>The short version</h2>
+<main>
+<h1 id="aline-privacy-policy">Aline: Privacy Policy</h1>
+<p><strong>Effective date: 2 November 2026</strong></p>
+<p>This policy covers Aline 1.0 and later, from the App Store and Google Play. Aline is published by <strong>White Rice Games LLC</strong>. Contact: <a href="mailto:dave@exigence.net"><span>dave@exigence.net</span></a>.</p>
+<p>Aline is a puzzle game. It is built to work without knowing who you are: there is no sign-up, no account to create and no advertising. This policy explains, in plain language, what the game sends, why, and how to control it.</p>
+<h2 id="the-short-version">The short version</h2>
 <ul>
-<li>The game plays fully offline. Your progress is saved <strong>on your device</strong>.</li>
-<li>Online features (the Nightfall leaderboard, Puzzle of the Day, purchases) use an <strong>anonymous install id</strong> — a random identifier created once when you first run the game. It is not your name, email, or device advertising id, and we cannot use it to identify or contact you.</li>
-<li>Optional gameplay analytics ("Share Stats") and crash reporting are <strong>off by default</strong> and only run if you turn them on.</li>
-<li>We never sell data, show ads, or share data with third parties for marketing, and we do <strong>not track you across other apps or websites</strong>.</li>
-</ul>
-
-<h2>Data stored on your device only</h2>
-<p>Game progress (completed puzzles, stars, scores, settings, hint balance, stardust) is stored locally in the app's private storage. It never leaves your device except as described below.</p>
-
-<h2>Leaderboard and online scores</h2>
-<p>If you play while online, your <strong>score</strong> (plus run duration and tiles cleared, used for cheat prevention) and your <strong>Puzzle of the Day streak</strong> are sent to our backend (hosted on Supabase) keyed to your anonymous install id. Leaderboard names shown in the game are whimsical handles generated from that anonymous id — you are never asked for, and we never store, a real name. You can play entirely offline; nothing is sent.</p>
-
-<h2>Optional analytics — "Share Stats" (off by default)</h2>
-<p>If you enable <strong>Settings → Share Stats</strong>, the game sends anonymous gameplay and performance events so we can see where the game is too hard, confusing, or slow. These events include:</p>
+<li><strong>Your progress is saved on your phone.</strong> Every mode plays offline.</li>
+<li><strong>When you play online, the game uses a random install ID.</strong> It sends the game results that the online features need: leaderboard scores, puzzle results and your daily-puzzle streak. These keep the leaderboards and move charts working and fair, so they're sent without asking. If you play offline, nothing is sent.</li>
+<li><strong>Share Stats is off unless you turn it on.</strong> It covers:
 <ul>
-<li><strong>Gameplay:</strong> e.g. puzzle completed, moves used, tutorial step reached, score.</li>
-<li><strong>Performance &amp; diagnostics:</strong> frame rates, memory use, your <strong>device model</strong> (e.g. "iPhone17,1"), <strong>operating system</strong>, and the <strong>app version</strong>.</li>
+<li>analytics;</li>
+<li>performance data;</li>
+<li>crash reports;</li>
+<li>an approximate, city-level location worked out from your IP address.</li>
+</ul></li>
+<li><strong>Daily reminders are local notifications</strong> set on your phone. We don't run a push server.</li>
+<li><strong>One optional purchase.</strong> Apple or Google takes the payment. We check the receipt and record the unlock against your install ID. We never see your card or payment details.</li>
+<li><strong>We don't show ads, track you across other apps or websites, or sell your data.</strong></li>
+<li><strong>You can ask us to see or delete your data at any time.</strong> Email <a href="mailto:dave@exigence.net"><span>dave@exigence.net</span></a>.</li>
 </ul>
-<p>All of it is tied only to your anonymous install id. No personal information, free text, contacts, photos, location, or advertising identifiers are ever included. Turning Share Stats off stops collection immediately and deletes any events still waiting to send.</p>
-
-<h2>Optional crash reporting (off by default)</h2>
-<p>Under the same Share Stats consent, crash reports (stack traces and basic device model / OS information — no personal data) are sent to <strong>Sentry</strong> (sentry.io), a third-party crash-reporting processor, so we can fix bugs. This is disabled when Share Stats is off.</p>
-
-<h2>What our servers necessarily see</h2>
-<p>Any time the app contacts our backend (for the features above), the server receives your device's <strong>IP address</strong>, as with any internet request. We use it only to deliver the response and to guard against abuse; we do not use it to build a profile of you or to track you, and we do not store it alongside your gameplay data for analytics.</p>
-
-<h2>Purchases</h2>
-<p>In-app purchases are processed entirely by the <strong>App Store / Google Play</strong>. We receive a purchase receipt to deliver what you bought; we never see your payment details. Purchase entitlements are stored on your device and keyed to your anonymous install id for restore.</p>
-
-<h2>Sharing</h2>
-<p>When you share a result, the image is created on your device and handed to your operating system's standard share sheet — <strong>you</strong> choose where it goes. Nothing is sent to our servers, and we do not track whether or where you share.</p>
-
-<h2>Children</h2>
-<p>Aline does not collect personal information from anyone, including children. It contains no ads, no chat, and no user-generated content, and it does not track users. It is suitable for all ages.</p>
-
-<h2>Data retention and deletion</h2>
-<p>Server-side data (leaderboard scores, Puzzle of the Day streak, and optional analytics) is keyed only to your anonymous install id. To delete it, contact us at the address above — because the id is anonymous we may ask for details like your leaderboard handle and approximate play times to locate the rows, and we will remove everything for that id. Deleting the app deletes all local data.</p>
-
-<h2>Changes</h2>
-<p>If this policy changes materially, the effective date above will be updated and the in-app link will point at the current version.</p>
+<h2 id="who-we-are">Who we are</h2>
+<p>White Rice Games LLC ("we", "us") makes Aline. We decide how the data described here is used, which makes us the "controller" under data protection law. To reach us about privacy, email <a href="mailto:dave@exigence.net"><span>dave@exigence.net</span></a>.</p>
+<h2 id="data-that-stays-on-your-phone">Data that stays on your phone</h2>
+<p>The game keeps the following in its private storage on your phone:</p>
+<ul>
+<li>your progress: completed puzzles, stars, scores, and your Nightfall and Zen bests;</li>
+<li>whether you've bought the unlock;</li>
+<li>your settings;</li>
+<li>your hints and streaks;</li>
+<li>your reminder schedule;</li>
+<li>a saved game in progress.</li>
+</ul>
+<p>None of this is uploaded, except the online results described below. Aline has no cloud save, so deleting the app deletes this data. Your phone's own backup (iCloud or Google) may still include it, depending on your device settings.</p>
+<h2 id="your-random-install-id">Your random install ID</h2>
+<p>The first time you play while connected to the internet, the game signs in to our backend anonymously. The backend is run by Supabase, and the sign-in gives your installation a random ID. The ID and its sign-in token are stored on your phone.</p>
+<p>The ID is not your name, email address, phone number or your device's advertising ID. We never ask for any of those.</p>
+<p>The ID stays the same each time you play, so it links your online records together. For that reason we treat it as pseudonymous personal data. If you delete the app, your phone discards the ID, and a reinstall starts with a new one.</p>
+<h2 id="sent-whenever-you-play-online-no-opt-in">Sent whenever you play online (no opt-in)</h2>
+<p>The leaderboards, the "how other players solved it" move charts and the daily streak need the following data. All of it is tied to your install ID.</p>
+<ul>
+<li><strong>Nightfall scores.</strong> Your score, how long the run lasted and how many tiles you cleared. These feed the global and weekly leaderboards.</li>
+<li><strong>Puzzle results.</strong> The number of moves and the time taken for each campaign or daily puzzle you finish. These feed the move charts.</li>
+<li><strong>Run starts.</strong> A record, timestamped by our server, made when you start a Nightfall run and when you submit a puzzle result. It lets the server check that a result is plausible.</li>
+<li><strong>Daily-puzzle streak.</strong> Your current and best streak and the date, sent each time you finish playing the daily puzzle.</li>
+<li><strong>Score checks.</strong> Our server automatically logs whether each submission was accepted, flagged or rejected, and why.
+<ul>
+<li>Implausible scores are rejected or flagged for review.</li>
+<li>This is the only automated decision we make, and it affects nothing beyond the leaderboards and move charts.</li>
+</ul></li>
+</ul>
+<p>We use this data to run the leaderboards and charts and to keep them fair. Our legal basis is that you asked for these features by using them, plus our legitimate interest in stopping cheating.</p>
+<p><strong>Leaderboards are public.</strong></p>
+<ul>
+<li>Other players see your score or move count next to an automatic handle, such as "Stargazer 1a2b".</li>
+<li>Their copy of the game receives your random install ID so it can draw that handle.</li>
+<li>They never see anything else about you.</li>
+</ul>
+<p>If you play offline, nothing is sent, and offline results aren't uploaded later. The one exception is your daily streak, which is updated the next time you finish a daily puzzle online.</p>
+<h2 id="share-stats-optional-off-by-default">Share Stats (optional, off by default)</h2>
+<p>The first time you open the game, it asks whether you'd like to share gameplay stats and crash reports. <strong>Nothing in this section is collected unless you tap YES</strong>, or later turn on <strong>Settings → Share Stats</strong>. Our legal basis is your consent.</p>
+<p>With Share Stats on, the game also sends the following. Everything except crash reports is tied to your install ID.</p>
+<ul>
+<li><strong>Gameplay and app events</strong>, for example:
+<ul>
+<li>Sessions starting and ending.</li>
+<li>Puzzles finished or abandoned, with moves, undos, hints and time.</li>
+<li>Tutorial steps.</li>
+<li>Nightfall and Zen runs.</li>
+<li>Which settings were switched on or off.</li>
+<li>Whether the reminder prompt was shown, whether notifications were allowed, and whether a reminder was opened.</li>
+<li>That you copied or shared a result. We don't record what you shared or where.</li>
+</ul></li>
+<li><strong>Performance and diagnostics</strong>, for example:
+<ul>
+<li>Device model, operating system, app version and build.</li>
+<li>Graphics chip and driver, number of processor cores, memory, and screen refresh rate.</li>
+<li>Frame timing, freezes, and signs that the phone is overheating.</li>
+</ul></li>
+<li><strong>Crash reports.</strong> These are sent to Sentry. They show what the app was doing when it crashed or hit an error (a technical stack trace), along with device, operating system and app details. They aren't linked to your install ID, though Sentry's software may add its own random ID. Separately, the game's own analytics note when it closed unexpectedly while open.</li>
+<li><strong>Approximate location.</strong> Our server works out a country, city and latitude/longitude from the IP address of your connection, using the location headers our network provider adds. Some details:
+<ul>
+<li>It's attached only to these analytics events.</li>
+<li>Latitude and longitude are rounded to 1 decimal place, which is about 11 km.</li>
+<li>Your IP address isn't stored with them.</li>
+</ul></li>
+</ul>
+<p>We use this to find where the game is too hard, confusing, slow or crashing, and to see roughly where players are.</p>
+<p><strong>To stop:</strong> turn off <strong>Settings → Share Stats</strong>.</p>
+<ul>
+<li>Analytics stop at once, and any events still waiting on your phone are deleted.</li>
+<li>Crash reporting stops no later than the next time you open the game.</li>
+<li>Data already sent is kept for the periods below, unless you ask us to delete it sooner.</li>
+</ul>
+<p>If you're under the age of digital consent where you live (13 to 16, depending on the country), please ask a parent before turning on Share Stats.</p>
+<h2 id="daily-reminders">Daily reminders</h2>
+<p>The daily reminder is optional. You can turn it on in <strong>Settings → Daily Reminder</strong>, or from the in-game prompt that offers bonus hints. When you do, your phone asks for permission to show notifications.</p>
+<p>The game then schedules two kinds of <strong>local notification</strong> on your phone:</p>
+<ul>
+<li>a reminder at about 8 pm your time;</li>
+<li>a "your constellations are waiting" note if you haven't played for a couple of days.</li>
+</ul>
+<p>No push token is created, and nothing is sent to us or anyone else to deliver them. If Share Stats is on, the game records whether reminders were scheduled and opened, as described above. To stop reminders, turn them off in Settings or in your phone's notification settings.</p>
+<h2 id="sharing-results">Sharing results</h2>
+<p>When you share a result, the game draws the image on your phone and hands it to the standard share sheet. You choose where it goes. Nothing is sent to our servers.</p>
+<h2 id="purchases">Purchases</h2>
+<p>Aline has one optional in-app purchase, <strong>The Whole Sky</strong>. It's a one-time unlock for the full deep-sky catalogue. Everything else in the game is free.</p>
+<ul>
+<li><strong>Apple or Google handles the payment.</strong> When you buy, the App Store or Google Play takes the payment under its own terms and privacy policy. We never see:
+<ul>
+<li>your card or bank details;</li>
+<li>your billing address;</li>
+<li>your Apple or Google account name or email.</li>
+</ul></li>
+<li><strong>We check the receipt with our backend.</strong>
+<ul>
+<li>After a purchase, or when you tap <strong>Restore Purchases</strong>, the game sends the store's receipt (its proof of purchase) to our backend, signed in with your random install ID.</li>
+<li>Our server asks Apple or Google whether the receipt is genuine. If it is, the server records the unlock against your install ID.</li>
+</ul></li>
+<li><strong>What we keep:</strong> the product, which store it came from, the store's transaction ID, the time of purchase and the store's answer to the receipt check. None of this includes payment details.</li>
+<li><strong>Why we keep it:</strong> to deliver what you bought, to let you restore it, and to stop fake receipts. Our legal basis is providing the purchase you asked for, plus our legitimate interest in preventing fraud.</li>
+<li><strong>Restoring:</strong> the purchase belongs to your Apple or Google account, not to the install ID. After a reinstall or on a new phone, open <strong>Settings → Restore Purchases</strong>, or the unlock sheet, and the store confirms it again.</li>
+<li><strong>Share Stats:</strong> if Share Stats is on, the analytics also note when the unlock sheet is opened and when a purchase succeeds, with the product or pack involved.</li>
+</ul>
+<h2 id="what-we-dont-do">What we don't do</h2>
+<ul>
+<li>We don't show ads or use advertising IDs.</li>
+<li>We don't track you across other companies' apps or websites.</li>
+<li>We don't sell or rent your data, share it for advertising, or pass it to data brokers.</li>
+<li>We don't ask for your name, email, contacts, photos, microphone or GPS location.</li>
+</ul>
+<h2 id="who-processes-the-data-for-us">Who processes the data for us</h2>
+<ul>
+<li><strong>Supabase (Supabase, Inc.)</strong> runs our backend: the database, the anonymous sign-in and the server functions. Our project is hosted on Amazon Web Services in the <strong>United States</strong> (us-east-2, Ohio).</li>
+<li><strong>Sentry (Functional Software, Inc., sentry.io)</strong> stores crash reports in the <strong>United States</strong>. It's used only when Share Stats is on.</li>
+</ul>
+<p>Both act on our instructions under their data processing terms. They don't use your data for their own purposes. We don't give your data to anyone else, unless the law requires it.</p>
+<p>Apple and Google run the app stores, process payments for the in-app purchase and run your phone's notification system. They do this as independent companies, and their own privacy policies apply. We receive only the purchase receipt described under Purchases.</p>
+<h2 id="internet-connections-and-ip-addresses">Internet connections and IP addresses</h2>
+<p>The game connects to the internet to sign in, send results, load leaderboards, check purchase receipts and download new puzzle packs. Whenever it does, our providers see your device's IP address, as with any internet request.</p>
+<p>We don't store IP addresses in our game or analytics data. Our providers do keep security and technical records that can include IP addresses:</p>
+<ul>
+<li>Supabase's sign-in service keeps a record of each sign-in session.</li>
+<li>Both providers keep short-lived request logs.</li>
+</ul>
+<p>These are used only to run and protect the service.</p>
+<h2 id="data-transfers">Data transfers</h2>
+<p>Your data is stored in the United States. If you're in the EU, the EEA or the UK, the transfer is covered by the Standard Contractual Clauses in Supabase's and Sentry's data processing agreements.</p>
+<h2 id="how-long-we-keep-data">How long we keep data</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>How long we keep it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Install ID, leaderboard scores, puzzle results and daily streak</td>
+<td>Until 24 months after the install ID was last used online, then deleted</td>
+</tr>
+<tr>
+<td>Run-start records</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>Purchase records (product, store, transaction ID, receipt check)</td>
+<td>As long as the install ID exists, then deleted with it. Apple and Google keep their own records of the sale.</td>
+</tr>
+<tr>
+<td>Score-check log</td>
+<td>12 months. If your install ID is deleted sooner, the log rows lose their link to it.</td>
+</tr>
+<tr>
+<td>Share Stats analytics, including approximate location</td>
+<td>13 months from collection</td>
+</tr>
+<tr>
+<td>Crash reports (Sentry)</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>Our providers' request logs, which can include IP addresses</td>
+<td>Up to 7 days. Sign-in session records are deleted with the install ID.</td>
+</tr>
+<tr>
+<td>Emails you send us</td>
+<td>Up to 2 years after our last message</td>
+</tr>
+<tr>
+<td>Data on your phone</td>
+<td>Until you delete the app</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>If you ask us to delete your data, we delete your install ID and everything linked to it. We don't wait for these periods to run out. Your purchase stays with your Apple or Google account, so you can still restore it. Crash reports aren't linked to your install ID, so we can't pick yours out; they're deleted when their period ends.</p>
+<h2 id="your-choices-and-rights">Your choices and rights</h2>
+<p>Your controls:</p>
+<ul>
+<li>Turn Share Stats off at any time in <strong>Settings → Share Stats</strong>.</li>
+<li>Turn reminders off in Settings or in your phone's notification settings.</li>
+<li>Play offline.</li>
+<li>Delete the app to remove everything stored on your phone.</li>
+</ul>
+<p>You can also ask us to:</p>
+<ul>
+<li>see the data we hold about you, or get a copy of it;</li>
+<li>correct it;</li>
+<li>delete it;</li>
+<li>restrict how we use it, or object to our use of it.</li>
+</ul>
+<p><strong>Where you live:</strong></p>
+<ul>
+<li><strong>EU, EEA and UK.</strong> These rights come from the GDPR and the UK GDPR. You can also complain to your data protection authority; in the UK, that's the ICO.</li>
+<li><strong>California.</strong> You have the right to know, delete and correct your personal information under the CCPA. We don't sell or "share" personal information as the CCPA defines it, and we won't treat you differently for using your rights.</li>
+</ul>
+<p>We honour these requests wherever you live.</p>
+<p><strong>How to ask:</strong> email <a href="mailto:dave@exigence.net"><span>dave@exigence.net</span></a>.</p>
+<p>We don't know who you are, so please tell us something that helps us find your records, such as:</p>
+<ul>
+<li>roughly when you started playing;</li>
+<li>your phone model;</li>
+<li>your best Nightfall score and roughly when you set it.</li>
+</ul>
+<p>We'll reply within one month. If we can't match any records to you, we'll tell you.</p>
+<h2 id="children">Children</h2>
+<p>Aline isn't directed at children under 13, and we don't knowingly collect personal information from them. The game has no ads, no chat, no content made by other players and no tracking. If you think a child under 13 has sent us information, contact us and we'll delete it.</p>
+<h2 id="security">Security</h2>
+<p>All data travels over encrypted connections (HTTPS). Our database rules let each copy of the game read and write only its own records, apart from the public leaderboards. Only we can see everyone's analytics and crash data.</p>
+<h2 id="test-versions">Test versions</h2>
+<p>Test builds through TestFlight or a Google Play testing track work differently:</p>
+<ul>
+<li>Share Stats is <strong>on by default</strong>, and the game tells you so on first launch. You can turn it off in Settings.</li>
+<li>Test builds may also include a feedback form, which sends what you type to Sentry, and a button that resets your progress.</li>
+</ul>
+<h2 id="changes-to-this-policy">Changes to this policy</h2>
+<p>We'll post any changes on this page and update the effective date at the top. If a change affects what Share Stats collects, we'll ask for your consent again where the law requires it.</p>
+<h2 id="contact">Contact</h2>
+<p>Email: <a href="mailto:dave@exigence.net"><span>dave@exigence.net</span></a></p>
+<p>Help and answers to common questions: <a href="support/">davelindsay84.github.io/aline-privacy/support/</a></p>
+</main>
+<footer>
+<p>© 2026 White Rice Games LLC · <a href="support/">Help and support</a> · <a href="mailto:dave@exigence.net">dave@exigence.net</a></p>
+</footer>
 </body>
 </html>
